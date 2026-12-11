@@ -24,6 +24,9 @@ links:
       name: channel
       to: "{{ M }}:m14-thru-2.5"
       toInstance: top-inner-2
+      # Its bearing's outer race pushed into the channel's 14mm hole, up to its
+      # flange
+      how: {pushForceMax: 20}
       # Meshing with the gear. The two models are not exact conjugates of each
       # other, so their flanks share about 1mm^3.
       # PartCAD excuses an overlap with something inside a sub-assembly by the
@@ -40,6 +43,8 @@ links:
       name: channel
       to: "{{ M }}:m14-thru-2.5"
       toInstance: right-inner-3
+      # Its outer race pushed into the channel's 14mm hole, up to its flange
+      how: {pushForceMax: 20}
 
   - part: {{ G }}:motion/shaft_8mmREX_72mm
     name: gear-shaft
@@ -75,6 +80,8 @@ links:
       name: channel
       to: "{{ M }}:m14-thru-2.5"
       toInstance: left-outer-3
+      # Its outer race pushed into the channel's 14mm hole, up to its flange
+      how: {pushForceMax: 20}
 
   # The gear, on its hub on the gear shaft: the hub on the far side of the gear
   # from the collar, as there is no room for it between the two. Of the turns

@@ -3,7 +3,7 @@
 # and the frame the bearings are held in differ from joint to joint, so they
 # belong to the link that uses this.
 links:
-  - part: //pub/robotics/parts/gobilda:motion/worm_8mmREX
+  - assembly: //pub/robotics/parts/gobilda:motion/worm_8mmREX
     name: worm
 
   # Between the worm and the first bearing

@@ -155,7 +155,7 @@ links:
       to: "//pub/std/metric/m:m8-thru-1"
       toInstance: side0
 
-  - part: //pub/robotics/parts/gobilda:motion/collar_clamping_8mmREX
+  - assembly: //pub/robotics/parts/gobilda:motion/collar_clamping_8mmREX
     name: collar
     connect:
       with: //pub/robotics/parts/gobilda:8mmREX-thru-9.5
@@ -166,7 +166,7 @@ links:
       to: //pub/robotics/parts/gobilda:8mmREX-thru-5
       toInstance: flange-side
 
-  - part: //pub/robotics/parts/gobilda:motion/coupler_hyper_8mm_8mmREX
+  - assembly: //pub/robotics/parts/gobilda:motion/coupler_hyper_8mm_8mmREX
     name: coupler
     connect:
       with: //pub/robotics/parts/gobilda:8mmREX-thru-10.5

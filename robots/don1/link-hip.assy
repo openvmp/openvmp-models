@@ -108,7 +108,7 @@ links:
       toInstance: left-inner-1-b
 
   # Where the hip sits on the turntable's output shaft
-  - part: {{ G }}:motion/hub_hyper_8mmREX
+  - assembly: {{ G }}:motion/hub_hyper_8mmREX
     name: hub-rear
     connect:
       with: "{{ M }}:m4-hole-10"
@@ -224,7 +224,7 @@ links:
       toInstance: {{ s.standoff_front[2] }}
 
   # Servo assembly
-  - part: {{ G }}:structure/mount_servo_43mm_std
+  - assembly: {{ G }}:structure/mount_servo_43mm_std
     name: servo-mount-side-{{ s.name }}
     connect:
       with: "{{ M }}:m4-thru-4.5"
@@ -243,7 +243,7 @@ links:
     location: {{ s.servo }}
 
   # Mounting for a thigh
-  - part: {{ G }}:motion/hub_hyper_8mmREX
+  - assembly: {{ G }}:motion/hub_hyper_8mmREX
     name: thign-hub-{{ s.name }}
     connect:
       with: "{{ M }}:m14-shaft-2"
@@ -278,7 +278,7 @@ links:
       to: "{{ M4 }}"
       toInstance: {{ s.beam2 }}
 
-  - part: {{ G }}:structure/mount_servo_43mm_std
+  - assembly: {{ G }}:structure/mount_servo_43mm_std
     name: servo-mount-vision-{{ s.name }}
     connect:
       with: "{{ M }}:m4-thru-6"
@@ -309,7 +309,7 @@ links:
       to: "{{ M }}:m14-thru-2.5"
       toInstance: {{ outer }}
 
-  - part: {{ G }}:motion/collar_set_6mm
+  - assembly: {{ G }}:motion/collar_set_6mm
     name: center-wheel-collar-{{ side }}
     connect:
       with: "{{ M }}:m-thru-depth;depth=8.5,size=6"

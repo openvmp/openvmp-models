@@ -92,7 +92,7 @@ links:
       toParams:
         moveZ: 14.6
 
-  - part: {{ G }}:motion/collar_clamping_8mmREX
+  - assembly: {{ G }}:motion/collar_clamping_8mmREX
     name: gear-collar
     connect:
       with: {{ G }}:8mmREX-thru-9.5

@@ -2,7 +2,7 @@
 # that carries it on its shaft. The shaft, and the worm it meshes with, belong
 # to the link that uses this (see assembly-worm).
 links:
-  - part: //pub/robotics/parts/gobilda:motion/hub_sonic_8mmREX
+  - assembly: //pub/robotics/parts/gobilda:motion/hub_sonic_8mmREX
     name: hub
 
   # Bolted by the threaded holes of its hub side to the ledged face of the hub,

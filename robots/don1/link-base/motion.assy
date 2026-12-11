@@ -87,7 +87,7 @@ links:
       toParams:
         moveZ: 14.6
 
-  - part: {{ G }}:motion/collar_clamping_8mmREX
+  - assembly: {{ G }}:motion/collar_clamping_8mmREX
     name: gear-collar
     connect:
       with: {{ G }}:8mmREX-thru-9.5
@@ -133,7 +133,7 @@ links:
       # sub-assembly's name, whole: it does not reach into one ('worm/worm-bearing-2').
       interferes: worm
 
-  - part: {{ G }}:motion/hub_sonic_8mmREX
+  - assembly: {{ G }}:motion/hub_sonic_8mmREX
     name: worm-hub
     connect:
       with: {{ G }}:8mmREX-thru-10
@@ -178,7 +178,7 @@ links:
     name: {{ side_name }}-spacer
     location: [[0, {{ y }}, -12.5], [-0.5774, -0.5774, 0.5774], 120]
 
-  - part: {{ G }}:motion/hub_sonic_5mm
+  - assembly: {{ G }}:motion/hub_sonic_5mm
     name: {{ side_name }}-hub
     location: [[14.5, {{ y - 4.6 }}, 4.5], [0, 0, 1], 0]
 

@@ -143,7 +143,7 @@ links:
       to: "{{ M }}:m8-thru-1"
       toInstance: side1
 
-  - part: {{ G }}:motion/collar_clamping_8mmREX
+  - assembly: {{ G }}:motion/collar_clamping_8mmREX
     name: rls-collar
     connect:
       with: {{ G }}:8mmREX-thru-9.5
@@ -154,7 +154,7 @@ links:
       to: {{ G }}:8mmREX-thru-5
       toInstance: flange-side
 
-  - part: {{ G }}:motion/coupler_hyper_8mm_8mmREX
+  - assembly: {{ G }}:motion/coupler_hyper_8mm_8mmREX
     name: coupler
     connect:
       with: {{ G }}:8mmREX-thru-10.5
@@ -297,7 +297,7 @@ links:
       # sub-assembly's name, whole: it does not reach into one ('worm/worm').
       interferes: worm
 
-  - part: {{ G }}:motion/hub_sonic_8mmREX
+  - assembly: {{ G }}:motion/hub_sonic_8mmREX
     name: knee-worm-hub
     connect:
       with: {{ G }}:8mmREX-thru-10
@@ -371,7 +371,7 @@ links:
       to: "{{ M }}:m5-thru-5"
       toInstance: h1-back
 
-  - part: {{ G }}:motion/hub_sonic_5mm
+  - assembly: {{ G }}:motion/hub_sonic_5mm
     name: knee-motor-hub
     location: [[-14.6, -60.878, -100.951], [0, -0.9239, -0.3827], 180]
 

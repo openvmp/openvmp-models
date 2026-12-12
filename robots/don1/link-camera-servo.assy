@@ -2,7 +2,7 @@ links:
   - part: //pub/robotics/parts/gobilda:motion/servo_attach_hub_low_25t
     name: hub
 
-  - part: //pub/robotics/parts/gobilda:structure/mount_servo_43mm_std
+  - assembly: //pub/robotics/parts/gobilda:structure/mount_servo_43mm_std
     name: mount
     connect:
       with: "//pub/std/metric/m:m4-thru-5"
